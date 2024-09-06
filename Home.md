@@ -1,1 +1,4 @@
-Welcome to the msa-repo wiki!
+## 설계 산출물
+- [[테이블 명세서]]
+- [[ERD]]
+- [[API 명세서]]
